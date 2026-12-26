@@ -1,7 +1,4 @@
 # Simple Voting System (Solidity)
-
-A simple smart contract built in Solidity for the Kharagpur Blockchain Society Core Team Selection (Task 2 - Part B).
-
 ## Features
 - **One Vote Per Wallet:** Uses a `mapping(address => bool)` to ensure each Ethereum address can vote only once.
 - **Two Candidates:** Supports voting for Candidate 1 or Candidate 2 (`vote(uint candidateId)`).
